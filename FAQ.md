@@ -9,4 +9,7 @@
    * Step 2 - Make changes to the move_group.launch file:
      * Add argument to the file [here](https://github.com/ros-industrial/industrial_moveit/blob/indigo-devel/stomp_test_kr210_moveit_config/launch/move_group.launch#L17). `<arg name="pipeline" default="stomp"/>`
      * Change the value [here](https://github.com/ros-industrial/industrial_moveit/blob/indigo-devel/stomp_test_kr210_moveit_config/launch/move_group.launch#L26) from ompl to `$(arg pipeline)`
+     * Add parameter to the file [here](https://github.com/ros-industrial/industrial_moveit/blob/indigo-devel/stomp_test_kr210_moveit_config/launch/move_group.launch#L49) `<param name="collision_detector" value="IndustrialFCL" />`
+
+<param name="collision_detector" value="IndustrialFCL" />
 
